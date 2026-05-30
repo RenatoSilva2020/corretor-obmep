@@ -1,0 +1,6 @@
+{
+  "name": "Leitor de Cartão-Resposta OMR",
+  "description": "Aplicativo para correção automática e precisa de cartões-resposta OMR como a OBMEP. Configure gabaritos prévios, envie fotos dos gabaritos ou escaneie via câmera do dispositivo, veja a pontuação em tempo real e edite marcações com facilidade.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
